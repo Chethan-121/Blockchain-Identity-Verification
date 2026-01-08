@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blockchain Transaction</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+</head>
+<body>
+  <div class="container mt-5">
+    <h2 class="text-center">🚀 Send 1 ETH to Another Account</h2>
+    <p class="text-center text-muted">
+      Network: Ganache<br>
+      Connected Wallet: <span id="userAddr" class="font-weight-bold text-primary"></span>
+    </p>
+
+    <div class="text-center">
+      <button class="btn btn-success" onclick="sendTransaction()">Send 1 ETH to 0xAdD25C...b37A</button>
+      <div id="status" class="mt-4"></div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">Go to Dashboard</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/transaction.js') }}?v=3"></script>
+</body>
+</html>

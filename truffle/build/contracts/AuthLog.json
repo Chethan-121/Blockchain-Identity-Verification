@@ -1,0 +1,2110 @@
+{
+  "contractName": "AuthLog",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "message",
+          "type": "string"
+        }
+      ],
+      "name": "UserAuthenticated",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "message",
+          "type": "string"
+        }
+      ],
+      "name": "logAuth",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.8.0+commit.c7dfd78e\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"message\",\"type\":\"string\"}],\"name\":\"UserAuthenticated\",\"type\":\"event\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"message\",\"type\":\"string\"}],\"name\":\"logAuth\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"project:/contracts/AuthLog.sol\":\"AuthLog\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"project:/contracts/AuthLog.sol\":{\"keccak256\":\"0xb8193ac60a13756134888be911584b500082d6280a8ac88805951f7628bec081\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://b965e8dec9a146ec730d02c0db1308c03352ec0350d9384562a2f584487b16ae\",\"dweb:/ipfs/QmWfLP7aipjY8aNXaNXqFB67qRRMfuWxiMhjBodiVqiR4A\"]}},\"version\":1}",
+  "bytecode": "0x608060405234801561001057600080fd5b506101c9806100206000396000f3fe608060405234801561001057600080fd5b506004361061002b5760003560e01c806378a34cc714610030575b600080fd5b61004361003e366004610089565b610045565b005b336001600160a01b03167fcc056e302790f099f0ad7ff9d8072d8cae658c1fe0fa3b4d34ad04a9d47fdbf18260405161007e919061012a565b60405180910390a250565b6000602080838503121561009b578182fd5b823567ffffffffffffffff808211156100b2578384fd5b818501915085601f8301126100c5578384fd5b8135818111156100d7576100d761017d565b604051601f8201601f19168101850183811182821017156100fa576100fa61017d565b6040528181528382018501881015610110578586fd5b818585018683013790810190930193909352509392505050565b6000602080835283518082850152825b818110156101565785810183015185820160400152820161013a565b818111156101675783604083870101525b50601f01601f1916929092016040019392505050565b634e487b7160e01b600052604160045260246000fdfea26469706673582212207989edd5bd607d1a7fcd95defcfd0ba78de2c4dce9a2904a739e983bab68eac964736f6c63430008000033",
+  "deployedBytecode": "0x608060405234801561001057600080fd5b506004361061002b5760003560e01c806378a34cc714610030575b600080fd5b61004361003e366004610089565b610045565b005b336001600160a01b03167fcc056e302790f099f0ad7ff9d8072d8cae658c1fe0fa3b4d34ad04a9d47fdbf18260405161007e919061012a565b60405180910390a250565b6000602080838503121561009b578182fd5b823567ffffffffffffffff808211156100b2578384fd5b818501915085601f8301126100c5578384fd5b8135818111156100d7576100d761017d565b604051601f8201601f19168101850183811182821017156100fa576100fa61017d565b6040528181528382018501881015610110578586fd5b818585018683013790810190930193909352509392505050565b6000602080835283518082850152825b818110156101565785810183015185820160400152820161013a565b818111156101675783604083870101525b50601f01601f1916929092016040019392505050565b634e487b7160e01b600052604160045260246000fdfea26469706673582212207989edd5bd607d1a7fcd95defcfd0ba78de2c4dce9a2904a739e983bab68eac964736f6c63430008000033",
+  "immutableReferences": {},
+  "generatedSources": [],
+  "deployedGeneratedSources": [
+    {
+      "ast": {
+        "nodeType": "YulBlock",
+        "src": "0:1714:1",
+        "statements": [
+          {
+            "nodeType": "YulBlock",
+            "src": "6:3:1",
+            "statements": []
+          },
+          {
+            "body": {
+              "nodeType": "YulBlock",
+              "src": "94:878:1",
+              "statements": [
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "104:12:1",
+                  "value": {
+                    "kind": "number",
+                    "nodeType": "YulLiteral",
+                    "src": "114:2:1",
+                    "type": "",
+                    "value": "32"
+                  },
+                  "variables": [
+                    {
+                      "name": "_1",
+                      "nodeType": "YulTypedName",
+                      "src": "108:2:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "161:26:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "170:6:1"
+                            },
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "178:6:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "revert",
+                            "nodeType": "YulIdentifier",
+                            "src": "163:6:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "163:22:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "163:22:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "name": "dataEnd",
+                            "nodeType": "YulIdentifier",
+                            "src": "136:7:1"
+                          },
+                          {
+                            "name": "headStart",
+                            "nodeType": "YulIdentifier",
+                            "src": "145:9:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "sub",
+                          "nodeType": "YulIdentifier",
+                          "src": "132:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "132:23:1"
+                      },
+                      {
+                        "name": "_1",
+                        "nodeType": "YulIdentifier",
+                        "src": "157:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "slt",
+                      "nodeType": "YulIdentifier",
+                      "src": "128:3:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "128:32:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "125:2:1"
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "196:37:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "name": "headStart",
+                        "nodeType": "YulIdentifier",
+                        "src": "223:9:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "calldataload",
+                      "nodeType": "YulIdentifier",
+                      "src": "210:12:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "210:23:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "offset",
+                      "nodeType": "YulTypedName",
+                      "src": "200:6:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "242:28:1",
+                  "value": {
+                    "kind": "number",
+                    "nodeType": "YulLiteral",
+                    "src": "252:18:1",
+                    "type": "",
+                    "value": "0xffffffffffffffff"
+                  },
+                  "variables": [
+                    {
+                      "name": "_2",
+                      "nodeType": "YulTypedName",
+                      "src": "246:2:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "297:26:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "306:6:1"
+                            },
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "314:6:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "revert",
+                            "nodeType": "YulIdentifier",
+                            "src": "299:6:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "299:22:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "299:22:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "name": "offset",
+                        "nodeType": "YulIdentifier",
+                        "src": "285:6:1"
+                      },
+                      {
+                        "name": "_2",
+                        "nodeType": "YulIdentifier",
+                        "src": "293:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "gt",
+                      "nodeType": "YulIdentifier",
+                      "src": "282:2:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "282:14:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "279:2:1"
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "332:32:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "name": "headStart",
+                        "nodeType": "YulIdentifier",
+                        "src": "346:9:1"
+                      },
+                      {
+                        "name": "offset",
+                        "nodeType": "YulIdentifier",
+                        "src": "357:6:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "add",
+                      "nodeType": "YulIdentifier",
+                      "src": "342:3:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "342:22:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "_3",
+                      "nodeType": "YulTypedName",
+                      "src": "336:2:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "412:26:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "421:6:1"
+                            },
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "429:6:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "revert",
+                            "nodeType": "YulIdentifier",
+                            "src": "414:6:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "414:22:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "414:22:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "arguments": [
+                              {
+                                "name": "_3",
+                                "nodeType": "YulIdentifier",
+                                "src": "391:2:1"
+                              },
+                              {
+                                "kind": "number",
+                                "nodeType": "YulLiteral",
+                                "src": "395:4:1",
+                                "type": "",
+                                "value": "0x1f"
+                              }
+                            ],
+                            "functionName": {
+                              "name": "add",
+                              "nodeType": "YulIdentifier",
+                              "src": "387:3:1"
+                            },
+                            "nodeType": "YulFunctionCall",
+                            "src": "387:13:1"
+                          },
+                          {
+                            "name": "dataEnd",
+                            "nodeType": "YulIdentifier",
+                            "src": "402:7:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "slt",
+                          "nodeType": "YulIdentifier",
+                          "src": "383:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "383:27:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "iszero",
+                      "nodeType": "YulIdentifier",
+                      "src": "376:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "376:35:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "373:2:1"
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "447:26:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "name": "_3",
+                        "nodeType": "YulIdentifier",
+                        "src": "470:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "calldataload",
+                      "nodeType": "YulIdentifier",
+                      "src": "457:12:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "457:16:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "_4",
+                      "nodeType": "YulTypedName",
+                      "src": "451:2:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "496:22:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [],
+                          "functionName": {
+                            "name": "panic_error_0x41",
+                            "nodeType": "YulIdentifier",
+                            "src": "498:16:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "498:18:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "498:18:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "name": "_4",
+                        "nodeType": "YulIdentifier",
+                        "src": "488:2:1"
+                      },
+                      {
+                        "name": "_2",
+                        "nodeType": "YulIdentifier",
+                        "src": "492:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "gt",
+                      "nodeType": "YulIdentifier",
+                      "src": "485:2:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "485:10:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "482:2:1"
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "527:23:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "547:2:1",
+                        "type": "",
+                        "value": "64"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mload",
+                      "nodeType": "YulIdentifier",
+                      "src": "541:5:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "541:9:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "memPtr",
+                      "nodeType": "YulTypedName",
+                      "src": "531:6:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "559:67:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "name": "memPtr",
+                            "nodeType": "YulIdentifier",
+                            "src": "585:6:1"
+                          },
+                          {
+                            "arguments": [
+                              {
+                                "arguments": [
+                                  {
+                                    "name": "_4",
+                                    "nodeType": "YulIdentifier",
+                                    "src": "601:2:1"
+                                  },
+                                  {
+                                    "kind": "number",
+                                    "nodeType": "YulLiteral",
+                                    "src": "605:4:1",
+                                    "type": "",
+                                    "value": "0x1f"
+                                  }
+                                ],
+                                "functionName": {
+                                  "name": "add",
+                                  "nodeType": "YulIdentifier",
+                                  "src": "597:3:1"
+                                },
+                                "nodeType": "YulFunctionCall",
+                                "src": "597:13:1"
+                              },
+                              {
+                                "arguments": [
+                                  {
+                                    "kind": "number",
+                                    "nodeType": "YulLiteral",
+                                    "src": "616:2:1",
+                                    "type": "",
+                                    "value": "31"
+                                  }
+                                ],
+                                "functionName": {
+                                  "name": "not",
+                                  "nodeType": "YulIdentifier",
+                                  "src": "612:3:1"
+                                },
+                                "nodeType": "YulFunctionCall",
+                                "src": "612:7:1"
+                              }
+                            ],
+                            "functionName": {
+                              "name": "and",
+                              "nodeType": "YulIdentifier",
+                              "src": "593:3:1"
+                            },
+                            "nodeType": "YulFunctionCall",
+                            "src": "593:27:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "581:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "581:40:1"
+                      },
+                      {
+                        "name": "_1",
+                        "nodeType": "YulIdentifier",
+                        "src": "623:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "add",
+                      "nodeType": "YulIdentifier",
+                      "src": "577:3:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "577:49:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "newFreePtr",
+                      "nodeType": "YulTypedName",
+                      "src": "563:10:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "685:22:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [],
+                          "functionName": {
+                            "name": "panic_error_0x41",
+                            "nodeType": "YulIdentifier",
+                            "src": "687:16:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "687:18:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "687:18:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "name": "newFreePtr",
+                            "nodeType": "YulIdentifier",
+                            "src": "644:10:1"
+                          },
+                          {
+                            "name": "_2",
+                            "nodeType": "YulIdentifier",
+                            "src": "656:2:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "gt",
+                          "nodeType": "YulIdentifier",
+                          "src": "641:2:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "641:18:1"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "name": "newFreePtr",
+                            "nodeType": "YulIdentifier",
+                            "src": "664:10:1"
+                          },
+                          {
+                            "name": "memPtr",
+                            "nodeType": "YulIdentifier",
+                            "src": "676:6:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "lt",
+                          "nodeType": "YulIdentifier",
+                          "src": "661:2:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "661:22:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "or",
+                      "nodeType": "YulIdentifier",
+                      "src": "638:2:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "638:46:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "635:2:1"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "723:2:1",
+                        "type": "",
+                        "value": "64"
+                      },
+                      {
+                        "name": "newFreePtr",
+                        "nodeType": "YulIdentifier",
+                        "src": "727:10:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "716:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "716:22:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "716:22:1"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "name": "memPtr",
+                        "nodeType": "YulIdentifier",
+                        "src": "754:6:1"
+                      },
+                      {
+                        "name": "_4",
+                        "nodeType": "YulIdentifier",
+                        "src": "762:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "747:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "747:18:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "747:18:1"
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "811:26:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "820:6:1"
+                            },
+                            {
+                              "name": "value0",
+                              "nodeType": "YulIdentifier",
+                              "src": "828:6:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "revert",
+                            "nodeType": "YulIdentifier",
+                            "src": "813:6:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "813:22:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "813:22:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "arguments": [
+                              {
+                                "name": "_3",
+                                "nodeType": "YulIdentifier",
+                                "src": "788:2:1"
+                              },
+                              {
+                                "name": "_4",
+                                "nodeType": "YulIdentifier",
+                                "src": "792:2:1"
+                              }
+                            ],
+                            "functionName": {
+                              "name": "add",
+                              "nodeType": "YulIdentifier",
+                              "src": "784:3:1"
+                            },
+                            "nodeType": "YulFunctionCall",
+                            "src": "784:11:1"
+                          },
+                          {
+                            "name": "_1",
+                            "nodeType": "YulIdentifier",
+                            "src": "797:2:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "780:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "780:20:1"
+                      },
+                      {
+                        "name": "dataEnd",
+                        "nodeType": "YulIdentifier",
+                        "src": "802:7:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "gt",
+                      "nodeType": "YulIdentifier",
+                      "src": "777:2:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "777:33:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "774:2:1"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "name": "memPtr",
+                            "nodeType": "YulIdentifier",
+                            "src": "863:6:1"
+                          },
+                          {
+                            "name": "_1",
+                            "nodeType": "YulIdentifier",
+                            "src": "871:2:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "859:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "859:15:1"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "name": "_3",
+                            "nodeType": "YulIdentifier",
+                            "src": "880:2:1"
+                          },
+                          {
+                            "name": "_1",
+                            "nodeType": "YulIdentifier",
+                            "src": "884:2:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "876:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "876:11:1"
+                      },
+                      {
+                        "name": "_4",
+                        "nodeType": "YulIdentifier",
+                        "src": "889:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "calldatacopy",
+                      "nodeType": "YulIdentifier",
+                      "src": "846:12:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "846:46:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "846:46:1"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "arguments": [
+                              {
+                                "name": "memPtr",
+                                "nodeType": "YulIdentifier",
+                                "src": "916:6:1"
+                              },
+                              {
+                                "name": "_4",
+                                "nodeType": "YulIdentifier",
+                                "src": "924:2:1"
+                              }
+                            ],
+                            "functionName": {
+                              "name": "add",
+                              "nodeType": "YulIdentifier",
+                              "src": "912:3:1"
+                            },
+                            "nodeType": "YulFunctionCall",
+                            "src": "912:15:1"
+                          },
+                          {
+                            "name": "_1",
+                            "nodeType": "YulIdentifier",
+                            "src": "929:2:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "908:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "908:24:1"
+                      },
+                      {
+                        "name": "value0",
+                        "nodeType": "YulIdentifier",
+                        "src": "934:6:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "901:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "901:40:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "901:40:1"
+                },
+                {
+                  "nodeType": "YulAssignment",
+                  "src": "950:16:1",
+                  "value": {
+                    "name": "memPtr",
+                    "nodeType": "YulIdentifier",
+                    "src": "960:6:1"
+                  },
+                  "variableNames": [
+                    {
+                      "name": "value0",
+                      "nodeType": "YulIdentifier",
+                      "src": "950:6:1"
+                    }
+                  ]
+                }
+              ]
+            },
+            "name": "abi_decode_tuple_t_string_memory_ptr",
+            "nodeType": "YulFunctionDefinition",
+            "parameters": [
+              {
+                "name": "headStart",
+                "nodeType": "YulTypedName",
+                "src": "60:9:1",
+                "type": ""
+              },
+              {
+                "name": "dataEnd",
+                "nodeType": "YulTypedName",
+                "src": "71:7:1",
+                "type": ""
+              }
+            ],
+            "returnVariables": [
+              {
+                "name": "value0",
+                "nodeType": "YulTypedName",
+                "src": "83:6:1",
+                "type": ""
+              }
+            ],
+            "src": "14:958:1"
+          },
+          {
+            "body": {
+              "nodeType": "YulBlock",
+              "src": "1098:482:1",
+              "statements": [
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "1108:12:1",
+                  "value": {
+                    "kind": "number",
+                    "nodeType": "YulLiteral",
+                    "src": "1118:2:1",
+                    "type": "",
+                    "value": "32"
+                  },
+                  "variables": [
+                    {
+                      "name": "_1",
+                      "nodeType": "YulTypedName",
+                      "src": "1112:2:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "name": "headStart",
+                        "nodeType": "YulIdentifier",
+                        "src": "1136:9:1"
+                      },
+                      {
+                        "name": "_1",
+                        "nodeType": "YulIdentifier",
+                        "src": "1147:2:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "1129:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1129:21:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "1129:21:1"
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "1159:27:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "name": "value0",
+                        "nodeType": "YulIdentifier",
+                        "src": "1179:6:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mload",
+                      "nodeType": "YulIdentifier",
+                      "src": "1173:5:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1173:13:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "length",
+                      "nodeType": "YulTypedName",
+                      "src": "1163:6:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "name": "headStart",
+                            "nodeType": "YulIdentifier",
+                            "src": "1206:9:1"
+                          },
+                          {
+                            "name": "_1",
+                            "nodeType": "YulIdentifier",
+                            "src": "1217:2:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "1202:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "1202:18:1"
+                      },
+                      {
+                        "name": "length",
+                        "nodeType": "YulIdentifier",
+                        "src": "1222:6:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "1195:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1195:34:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "1195:34:1"
+                },
+                {
+                  "nodeType": "YulVariableDeclaration",
+                  "src": "1238:13:1",
+                  "value": {
+                    "name": "tail",
+                    "nodeType": "YulIdentifier",
+                    "src": "1247:4:1"
+                  },
+                  "variables": [
+                    {
+                      "name": "i",
+                      "nodeType": "YulTypedName",
+                      "src": "1242:1:1",
+                      "type": ""
+                    }
+                  ]
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "1310:90:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [
+                            {
+                              "arguments": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "name": "headStart",
+                                      "nodeType": "YulIdentifier",
+                                      "src": "1339:9:1"
+                                    },
+                                    {
+                                      "name": "i",
+                                      "nodeType": "YulIdentifier",
+                                      "src": "1350:1:1"
+                                    }
+                                  ],
+                                  "functionName": {
+                                    "name": "add",
+                                    "nodeType": "YulIdentifier",
+                                    "src": "1335:3:1"
+                                  },
+                                  "nodeType": "YulFunctionCall",
+                                  "src": "1335:17:1"
+                                },
+                                {
+                                  "kind": "number",
+                                  "nodeType": "YulLiteral",
+                                  "src": "1354:2:1",
+                                  "type": "",
+                                  "value": "64"
+                                }
+                              ],
+                              "functionName": {
+                                "name": "add",
+                                "nodeType": "YulIdentifier",
+                                "src": "1331:3:1"
+                              },
+                              "nodeType": "YulFunctionCall",
+                              "src": "1331:26:1"
+                            },
+                            {
+                              "arguments": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "arguments": [
+                                        {
+                                          "name": "value0",
+                                          "nodeType": "YulIdentifier",
+                                          "src": "1373:6:1"
+                                        },
+                                        {
+                                          "name": "i",
+                                          "nodeType": "YulIdentifier",
+                                          "src": "1381:1:1"
+                                        }
+                                      ],
+                                      "functionName": {
+                                        "name": "add",
+                                        "nodeType": "YulIdentifier",
+                                        "src": "1369:3:1"
+                                      },
+                                      "nodeType": "YulFunctionCall",
+                                      "src": "1369:14:1"
+                                    },
+                                    {
+                                      "name": "_1",
+                                      "nodeType": "YulIdentifier",
+                                      "src": "1385:2:1"
+                                    }
+                                  ],
+                                  "functionName": {
+                                    "name": "add",
+                                    "nodeType": "YulIdentifier",
+                                    "src": "1365:3:1"
+                                  },
+                                  "nodeType": "YulFunctionCall",
+                                  "src": "1365:23:1"
+                                }
+                              ],
+                              "functionName": {
+                                "name": "mload",
+                                "nodeType": "YulIdentifier",
+                                "src": "1359:5:1"
+                              },
+                              "nodeType": "YulFunctionCall",
+                              "src": "1359:30:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "mstore",
+                            "nodeType": "YulIdentifier",
+                            "src": "1324:6:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "1324:66:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "1324:66:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "name": "i",
+                        "nodeType": "YulIdentifier",
+                        "src": "1271:1:1"
+                      },
+                      {
+                        "name": "length",
+                        "nodeType": "YulIdentifier",
+                        "src": "1274:6:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "lt",
+                      "nodeType": "YulIdentifier",
+                      "src": "1268:2:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1268:13:1"
+                  },
+                  "nodeType": "YulForLoop",
+                  "post": {
+                    "nodeType": "YulBlock",
+                    "src": "1282:19:1",
+                    "statements": [
+                      {
+                        "nodeType": "YulAssignment",
+                        "src": "1284:15:1",
+                        "value": {
+                          "arguments": [
+                            {
+                              "name": "i",
+                              "nodeType": "YulIdentifier",
+                              "src": "1293:1:1"
+                            },
+                            {
+                              "name": "_1",
+                              "nodeType": "YulIdentifier",
+                              "src": "1296:2:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "add",
+                            "nodeType": "YulIdentifier",
+                            "src": "1289:3:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "1289:10:1"
+                        },
+                        "variableNames": [
+                          {
+                            "name": "i",
+                            "nodeType": "YulIdentifier",
+                            "src": "1284:1:1"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "pre": {
+                    "nodeType": "YulBlock",
+                    "src": "1264:3:1",
+                    "statements": []
+                  },
+                  "src": "1260:140:1"
+                },
+                {
+                  "body": {
+                    "nodeType": "YulBlock",
+                    "src": "1434:69:1",
+                    "statements": [
+                      {
+                        "expression": {
+                          "arguments": [
+                            {
+                              "arguments": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "name": "headStart",
+                                      "nodeType": "YulIdentifier",
+                                      "src": "1463:9:1"
+                                    },
+                                    {
+                                      "name": "length",
+                                      "nodeType": "YulIdentifier",
+                                      "src": "1474:6:1"
+                                    }
+                                  ],
+                                  "functionName": {
+                                    "name": "add",
+                                    "nodeType": "YulIdentifier",
+                                    "src": "1459:3:1"
+                                  },
+                                  "nodeType": "YulFunctionCall",
+                                  "src": "1459:22:1"
+                                },
+                                {
+                                  "kind": "number",
+                                  "nodeType": "YulLiteral",
+                                  "src": "1483:2:1",
+                                  "type": "",
+                                  "value": "64"
+                                }
+                              ],
+                              "functionName": {
+                                "name": "add",
+                                "nodeType": "YulIdentifier",
+                                "src": "1455:3:1"
+                              },
+                              "nodeType": "YulFunctionCall",
+                              "src": "1455:31:1"
+                            },
+                            {
+                              "name": "tail",
+                              "nodeType": "YulIdentifier",
+                              "src": "1488:4:1"
+                            }
+                          ],
+                          "functionName": {
+                            "name": "mstore",
+                            "nodeType": "YulIdentifier",
+                            "src": "1448:6:1"
+                          },
+                          "nodeType": "YulFunctionCall",
+                          "src": "1448:45:1"
+                        },
+                        "nodeType": "YulExpressionStatement",
+                        "src": "1448:45:1"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "arguments": [
+                      {
+                        "name": "i",
+                        "nodeType": "YulIdentifier",
+                        "src": "1415:1:1"
+                      },
+                      {
+                        "name": "length",
+                        "nodeType": "YulIdentifier",
+                        "src": "1418:6:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "gt",
+                      "nodeType": "YulIdentifier",
+                      "src": "1412:2:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1412:13:1"
+                  },
+                  "nodeType": "YulIf",
+                  "src": "1409:2:1"
+                },
+                {
+                  "nodeType": "YulAssignment",
+                  "src": "1512:62:1",
+                  "value": {
+                    "arguments": [
+                      {
+                        "arguments": [
+                          {
+                            "name": "headStart",
+                            "nodeType": "YulIdentifier",
+                            "src": "1528:9:1"
+                          },
+                          {
+                            "arguments": [
+                              {
+                                "arguments": [
+                                  {
+                                    "name": "length",
+                                    "nodeType": "YulIdentifier",
+                                    "src": "1547:6:1"
+                                  },
+                                  {
+                                    "kind": "number",
+                                    "nodeType": "YulLiteral",
+                                    "src": "1555:2:1",
+                                    "type": "",
+                                    "value": "31"
+                                  }
+                                ],
+                                "functionName": {
+                                  "name": "add",
+                                  "nodeType": "YulIdentifier",
+                                  "src": "1543:3:1"
+                                },
+                                "nodeType": "YulFunctionCall",
+                                "src": "1543:15:1"
+                              },
+                              {
+                                "arguments": [
+                                  {
+                                    "kind": "number",
+                                    "nodeType": "YulLiteral",
+                                    "src": "1564:2:1",
+                                    "type": "",
+                                    "value": "31"
+                                  }
+                                ],
+                                "functionName": {
+                                  "name": "not",
+                                  "nodeType": "YulIdentifier",
+                                  "src": "1560:3:1"
+                                },
+                                "nodeType": "YulFunctionCall",
+                                "src": "1560:7:1"
+                              }
+                            ],
+                            "functionName": {
+                              "name": "and",
+                              "nodeType": "YulIdentifier",
+                              "src": "1539:3:1"
+                            },
+                            "nodeType": "YulFunctionCall",
+                            "src": "1539:29:1"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "add",
+                          "nodeType": "YulIdentifier",
+                          "src": "1524:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "1524:45:1"
+                      },
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "1571:2:1",
+                        "type": "",
+                        "value": "64"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "add",
+                      "nodeType": "YulIdentifier",
+                      "src": "1520:3:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1520:54:1"
+                  },
+                  "variableNames": [
+                    {
+                      "name": "tail",
+                      "nodeType": "YulIdentifier",
+                      "src": "1512:4:1"
+                    }
+                  ]
+                }
+              ]
+            },
+            "name": "abi_encode_tuple_t_string_memory_ptr__to_t_string_memory_ptr__fromStack_reversed",
+            "nodeType": "YulFunctionDefinition",
+            "parameters": [
+              {
+                "name": "headStart",
+                "nodeType": "YulTypedName",
+                "src": "1067:9:1",
+                "type": ""
+              },
+              {
+                "name": "value0",
+                "nodeType": "YulTypedName",
+                "src": "1078:6:1",
+                "type": ""
+              }
+            ],
+            "returnVariables": [
+              {
+                "name": "tail",
+                "nodeType": "YulTypedName",
+                "src": "1089:4:1",
+                "type": ""
+              }
+            ],
+            "src": "977:603:1"
+          },
+          {
+            "body": {
+              "nodeType": "YulBlock",
+              "src": "1617:95:1",
+              "statements": [
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "1634:1:1",
+                        "type": "",
+                        "value": "0"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "number",
+                            "nodeType": "YulLiteral",
+                            "src": "1641:3:1",
+                            "type": "",
+                            "value": "224"
+                          },
+                          {
+                            "kind": "number",
+                            "nodeType": "YulLiteral",
+                            "src": "1646:10:1",
+                            "type": "",
+                            "value": "0x4e487b71"
+                          }
+                        ],
+                        "functionName": {
+                          "name": "shl",
+                          "nodeType": "YulIdentifier",
+                          "src": "1637:3:1"
+                        },
+                        "nodeType": "YulFunctionCall",
+                        "src": "1637:20:1"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "1627:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1627:31:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "1627:31:1"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "1674:1:1",
+                        "type": "",
+                        "value": "4"
+                      },
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "1677:4:1",
+                        "type": "",
+                        "value": "0x41"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "mstore",
+                      "nodeType": "YulIdentifier",
+                      "src": "1667:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1667:15:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "1667:15:1"
+                },
+                {
+                  "expression": {
+                    "arguments": [
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "1698:1:1",
+                        "type": "",
+                        "value": "0"
+                      },
+                      {
+                        "kind": "number",
+                        "nodeType": "YulLiteral",
+                        "src": "1701:4:1",
+                        "type": "",
+                        "value": "0x24"
+                      }
+                    ],
+                    "functionName": {
+                      "name": "revert",
+                      "nodeType": "YulIdentifier",
+                      "src": "1691:6:1"
+                    },
+                    "nodeType": "YulFunctionCall",
+                    "src": "1691:15:1"
+                  },
+                  "nodeType": "YulExpressionStatement",
+                  "src": "1691:15:1"
+                }
+              ]
+            },
+            "name": "panic_error_0x41",
+            "nodeType": "YulFunctionDefinition",
+            "src": "1585:127:1"
+          }
+        ]
+      },
+      "contents": "{\n    { }\n    function abi_decode_tuple_t_string_memory_ptr(headStart, dataEnd) -> value0\n    {\n        let _1 := 32\n        if slt(sub(dataEnd, headStart), _1) { revert(value0, value0) }\n        let offset := calldataload(headStart)\n        let _2 := 0xffffffffffffffff\n        if gt(offset, _2) { revert(value0, value0) }\n        let _3 := add(headStart, offset)\n        if iszero(slt(add(_3, 0x1f), dataEnd)) { revert(value0, value0) }\n        let _4 := calldataload(_3)\n        if gt(_4, _2) { panic_error_0x41() }\n        let memPtr := mload(64)\n        let newFreePtr := add(add(memPtr, and(add(_4, 0x1f), not(31))), _1)\n        if or(gt(newFreePtr, _2), lt(newFreePtr, memPtr)) { panic_error_0x41() }\n        mstore(64, newFreePtr)\n        mstore(memPtr, _4)\n        if gt(add(add(_3, _4), _1), dataEnd) { revert(value0, value0) }\n        calldatacopy(add(memPtr, _1), add(_3, _1), _4)\n        mstore(add(add(memPtr, _4), _1), value0)\n        value0 := memPtr\n    }\n    function abi_encode_tuple_t_string_memory_ptr__to_t_string_memory_ptr__fromStack_reversed(headStart, value0) -> tail\n    {\n        let _1 := 32\n        mstore(headStart, _1)\n        let length := mload(value0)\n        mstore(add(headStart, _1), length)\n        let i := tail\n        for { } lt(i, length) { i := add(i, _1) }\n        {\n            mstore(add(add(headStart, i), 64), mload(add(add(value0, i), _1)))\n        }\n        if gt(i, length)\n        {\n            mstore(add(add(headStart, length), 64), tail)\n        }\n        tail := add(add(headStart, and(add(length, 31), not(31))), 64)\n    }\n    function panic_error_0x41()\n    {\n        mstore(0, shl(224, 0x4e487b71))\n        mstore(4, 0x41)\n        revert(0, 0x24)\n    }\n}",
+      "id": 1,
+      "language": "Yul",
+      "name": "#utility.yul"
+    }
+  ],
+  "sourceMap": "60:206:0:-:0;;;;;;;;;;;;;;;;;;;",
+  "deployedSourceMap": "60:206:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;154:109;;;;;;:::i;:::-;;:::i;:::-;;;235:10;-1:-1:-1;;;;;217:38:0;;247:7;217:38;;;;;;:::i;:::-;;;;;;;;154:109;:::o;14:958:1:-;;114:2;157;145:9;136:7;132:23;128:32;125:2;;;178:6;170;163:22;125:2;223:9;210:23;252:18;293:2;285:6;282:14;279:2;;;314:6;306;299:22;279:2;357:6;346:9;342:22;332:32;;402:7;395:4;391:2;387:13;383:27;373:2;;429:6;421;414:22;373:2;470;457:16;492:2;488;485:10;482:2;;;498:18;;:::i;:::-;547:2;541:9;616:2;597:13;;-1:-1:-1;;593:27:1;581:40;;577:49;;641:18;;;661:22;;;638:46;635:2;;;687:18;;:::i;:::-;723:2;716:22;747:18;;;784:11;;;780:20;;777:33;-1:-1:-1;774:2:1;;;828:6;820;813:22;774:2;889;884;880;876:11;871:2;863:6;859:15;846:46;912:15;;;908:24;;;901:40;;;;-1:-1:-1;916:6:1;94:878;-1:-1:-1;;;94:878:1:o;977:603::-;;1118:2;1147;1136:9;1129:21;1179:6;1173:13;1222:6;1217:2;1206:9;1202:18;1195:34;1247:4;1260:140;1274:6;1271:1;1268:13;1260:140;;;1369:14;;;1365:23;;1359:30;1335:17;;;1354:2;1331:26;1324:66;1289:10;;1260:140;;;1418:6;1415:1;1412:13;1409:2;;;1488:4;1483:2;1474:6;1463:9;1459:22;1455:31;1448:45;1409:2;-1:-1:-1;1564:2:1;1543:15;-1:-1:-1;;1539:29:1;1524:45;;;;1571:2;1520:54;;1098:482;-1:-1:-1;;;1098:482:1:o;1585:127::-;1646:10;1641:3;1637:20;1634:1;1627:31;1677:4;1674:1;1667:15;1701:4;1698:1;1691:15",
+  "source": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.0;\r\n\r\ncontract AuthLog {\r\n    event UserAuthenticated(address indexed user, string message);\r\n\r\n    function logAuth(string memory message) public {\r\n        emit UserAuthenticated(msg.sender, message);\r\n    }\r\n}\r\n",
+  "sourcePath": "D:\\blockchain_identity_verification\\app2\\truffle\\contracts\\AuthLog.sol",
+  "ast": {
+    "absolutePath": "project:/contracts/AuthLog.sol",
+    "exportedSymbols": {
+      "AuthLog": [
+        20
+      ]
+    },
+    "id": 21,
+    "license": "MIT",
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 1,
+        "literals": [
+          "solidity",
+          "^",
+          "0.8",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "33:23:0"
+      },
+      {
+        "abstract": false,
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "fullyImplemented": true,
+        "id": 20,
+        "linearizedBaseContracts": [
+          20
+        ],
+        "name": "AuthLog",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "anonymous": false,
+            "id": 7,
+            "name": "UserAuthenticated",
+            "nodeType": "EventDefinition",
+            "parameters": {
+              "id": 6,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 3,
+                  "indexed": true,
+                  "mutability": "mutable",
+                  "name": "user",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7,
+                  "src": "108:20:0",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 2,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "108:7:0",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 5,
+                  "indexed": false,
+                  "mutability": "mutable",
+                  "name": "message",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7,
+                  "src": "130:14:0",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 4,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "130:6:0",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "visibility": "internal"
+                }
+              ],
+              "src": "107:38:0"
+            },
+            "src": "84:62:0"
+          },
+          {
+            "body": {
+              "id": 18,
+              "nodeType": "Block",
+              "src": "201:62:0",
+              "statements": [
+                {
+                  "eventCall": {
+                    "arguments": [
+                      {
+                        "expression": {
+                          "id": 13,
+                          "name": "msg",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 4294967281,
+                          "src": "235:3:0",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_magic_message",
+                            "typeString": "msg"
+                          }
+                        },
+                        "id": 14,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "memberName": "sender",
+                        "nodeType": "MemberAccess",
+                        "src": "235:10:0",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      },
+                      {
+                        "id": 15,
+                        "name": "message",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 9,
+                        "src": "247:7:0",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_string_memory_ptr",
+                          "typeString": "string memory"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        },
+                        {
+                          "typeIdentifier": "t_string_memory_ptr",
+                          "typeString": "string memory"
+                        }
+                      ],
+                      "id": 12,
+                      "name": "UserAuthenticated",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 7,
+                      "src": "217:17:0",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_event_nonpayable$_t_address_$_t_string_memory_ptr_$returns$__$",
+                        "typeString": "function (address,string memory)"
+                      }
+                    },
+                    "id": 16,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "217:38:0",
+                    "tryCall": false,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 17,
+                  "nodeType": "EmitStatement",
+                  "src": "212:43:0"
+                }
+              ]
+            },
+            "functionSelector": "78a34cc7",
+            "id": 19,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "logAuth",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 10,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 9,
+                  "mutability": "mutable",
+                  "name": "message",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 19,
+                  "src": "171:21:0",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 8,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "171:6:0",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "visibility": "internal"
+                }
+              ],
+              "src": "170:23:0"
+            },
+            "returnParameters": {
+              "id": 11,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "201:0:0"
+            },
+            "scope": 20,
+            "src": "154:109:0",
+            "stateMutability": "nonpayable",
+            "virtual": false,
+            "visibility": "public"
+          }
+        ],
+        "scope": 21,
+        "src": "60:206:0"
+      }
+    ],
+    "src": "33:235:0"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.8.0+commit.c7dfd78e.Emscripten.clang"
+  },
+  "networks": {
+    "1752560997480": {
+      "events": {},
+      "links": {},
+      "address": "0xd2bbF029a472D781f65A68D7E8a0e3f1238C9E00",
+      "transactionHash": "0x7ce81cbcb1105b39bac17fad56102daa6bb6d07a69f3a33012b5f94b22697955"
+    },
+    "1752648037749": {
+      "events": {},
+      "links": {},
+      "address": "0x7F17112345Af252CEC4B6ffcafA4d323d32D3bA7",
+      "transactionHash": "0x2f019e3c20107ebeca8b93069e71a7fdc953277ce40428a179d76f1661051817"
+    },
+    "1753255457168": {
+      "events": {},
+      "links": {},
+      "address": "0x923136cbA09A33D178f3c24202705135ef530c17",
+      "transactionHash": "0x1c15297c444886e87996b93a17e2966d43c7279f2c8fbee3201d14f4a31ab9c2"
+    },
+    "1753316179396": {
+      "events": {},
+      "links": {},
+      "address": "0xBF6D51B0290b6e1c6dE0B0049b50EbAD19b5Ee5b",
+      "transactionHash": "0xff0089a39de1d6ae9fd3d73e02968acf6ff4be329e3a5f6321ffe5bd25bb7843"
+    },
+    "1753332833330": {
+      "events": {},
+      "links": {},
+      "address": "0xad86d3D11abCedecEd1E388E63bF13CdD4E2893D",
+      "transactionHash": "0x32e764e25a8f9c1437559d782fa5ec16e547dc486fa4033b9cfc5c1a0d841f4d"
+    },
+    "1753334793374": {
+      "events": {},
+      "links": {},
+      "address": "0xd1389cE54BAEaA6b69B8310196A134DEAD3fF98d",
+      "transactionHash": "0x6ed6f14a8bba63408d9cb2f4d79755450dfcd219d40ba9d7340fb172fd5dfb1e"
+    },
+    "1753339430050": {
+      "events": {},
+      "links": {},
+      "address": "0xf2Bca6e611F60727D07920De607A1A53d7B3AF4C",
+      "transactionHash": "0x2fa57bafa81f795611b37f648d6fa363977471a0b5ba3deab4ca2038d2f70300"
+    },
+    "1753417713336": {
+      "events": {},
+      "links": {},
+      "address": "0xd4a87dd989E520e0ec27376d54425CbFBF91874C",
+      "transactionHash": "0x63526dc19bf69143b8067cfe142ea203682ee7a2d5cbf5bf61756b064cb1cc8e"
+    },
+    "1753716763337": {
+      "events": {},
+      "links": {},
+      "address": "0x3dBaD8DFa8D00b6E2798dBeE4CC1d0c0220F0f1e",
+      "transactionHash": "0x8ee67de479b624d1bab3d0a7c2fae0ef4f2c8a2cb01c9cb9c2a3cccf2f3c5fc6"
+    },
+    "1754366908674": {
+      "events": {},
+      "links": {},
+      "address": "0xeABb4d4F7c95ADA8F797d226280B41A07C45F291",
+      "transactionHash": "0xa46b6a60fb70fe6a334b0c4bd3ae2ecba55efcff2f109ab24387717e5b7d6285"
+    },
+    "1754548703932": {
+      "events": {},
+      "links": {},
+      "address": "0x7B6658985F53C2Eb366F2f60d70Fd7633Ced6282",
+      "transactionHash": "0x4097cc5bc89d6e42d404d562bc830f7ff34ae860227472f9e6c8beb632924f05"
+    },
+    "1754961034480": {
+      "events": {},
+      "links": {},
+      "address": "0xFFc96C2E087A446594C897E5491acDDb9464B644",
+      "transactionHash": "0x062f85b6c541c1c2f68909e87f6664f1e61de858870e2f51a687c5786d744b0a"
+    },
+    "1754977776041": {
+      "events": {},
+      "links": {},
+      "address": "0x2A5C5b7b165a20c844127DbAfcfd1d05B5EE8E49",
+      "transactionHash": "0x338e525125a934fcedf4f96c06762d465f4ab605d45306adf07b60a213d4785f"
+    },
+    "1755089445273": {
+      "events": {},
+      "links": {},
+      "address": "0x985804b0d4Fde98e8D22A260560fBc961098AdE6",
+      "transactionHash": "0xd82714a7731f62413dd46d3785e40befdf44e256f40d9abdd93b29ff0135c72c"
+    },
+    "1755434592862": {
+      "events": {},
+      "links": {},
+      "address": "0xdAf780987B2b132EaDC06bAb8b619064919380D9",
+      "transactionHash": "0xafc114d3651d363f98317181a681918159ddce03397f9cc3ef0ac14c0e7a223e"
+    },
+    "1755535528932": {
+      "events": {},
+      "links": {},
+      "address": "0xDc1C5d96cB40c1061418b9818496B1433Db41216",
+      "transactionHash": "0x9b93ab0deae7d2387a36626ca5f3086dae9a79fb84324413d175e80b73740aa3"
+    },
+    "1755931395980": {
+      "events": {},
+      "links": {},
+      "address": "0x4e7634285449e41154Fec8C7bc55Db2C6E0030Df",
+      "transactionHash": "0x4e5e39d03c08883dce4ececdbbef099fa9ee6925b959db044142826c624d0cd1"
+    },
+    "1755932734453": {
+      "events": {},
+      "links": {},
+      "address": "0x9C8D7200E4Ecf0d6B8934e4c3C45274B3b2Bd220",
+      "transactionHash": "0x2ca9428eca8c8b9582783ba864f4cd01a2a8911aaacbc1a6d79af8c7d0a408a3"
+    },
+    "1755933522477": {
+      "events": {},
+      "links": {},
+      "address": "0xB35bb9a64A945fCDeC515d28F4a6d797a5427E64",
+      "transactionHash": "0x730fbce443987e9b550fe06b6d912493a8e64dddb9e1997fcfd3f299b9ffb692"
+    },
+    "1756039218006": {
+      "events": {},
+      "links": {},
+      "address": "0xa57cd5e1D149E55C54695C0abEF686069D761bB5",
+      "transactionHash": "0x2fb89045a9e3b64fb98c0b95e80611f0a70659eddfbb2805e93eb19b6860ffcc"
+    },
+    "1756228812883": {
+      "events": {},
+      "links": {},
+      "address": "0xa836d0eF4E8F419cF5e4cF5531b3a62E1d7EbbE2",
+      "transactionHash": "0x29bd688f40b42f2b4be6685283cf2ba4889dd4b99929f9b3973a9d7b60bc65b2"
+    },
+    "1756357317138": {
+      "events": {},
+      "links": {},
+      "address": "0xa392f85371C407330DD681AE13331E7B1202CCe3",
+      "transactionHash": "0x8b514cf4b0157650f85d2be71fae23c9106bd5a87a48a7a2b872c5ae059909bf"
+    },
+    "1756440978635": {
+      "events": {},
+      "links": {},
+      "address": "0xbDf6a99b09dE7B3E82B1fbb3720AFC03C3E6C682",
+      "transactionHash": "0x6ee12ed3b0c83be18f20cb3df99b126493c4858aef1ebd6e2b742b5df79578b7"
+    },
+    "1756621570453": {
+      "events": {},
+      "links": {},
+      "address": "0xc5a442CA63a72b5A1df2A1f9b2a8B4963ed70c92",
+      "transactionHash": "0x07930518c51ef52628d253362bc6e47438cb829f9a4756674cb2695b8d5e73de"
+    },
+    "1759126491178": {
+      "events": {},
+      "links": {},
+      "address": "0x548d53Cc065d4335662ecbdf985E1B3B32dFf0C3",
+      "transactionHash": "0x5e77ea09de17056c3980033bfac5e63fa17443d28814763aecafe0beeed9169c"
+    },
+    "1759643618245": {
+      "events": {},
+      "links": {},
+      "address": "0x97bA9A87C01C20420F849800DFF570f58a523788",
+      "transactionHash": "0x826bdf9ef8df9d5a907a40d34dde847518b65b24343e08aac5914c802f5fc216"
+    },
+    "1759644404452": {
+      "events": {},
+      "links": {},
+      "address": "0xFb748c923cDe21Bc9C63136213e15976Fd13db80",
+      "transactionHash": "0xd77803555989fb72e08446868fde6b942b34e615f861ec6eb940567d75d0de5f"
+    },
+    "1761403324680": {
+      "events": {},
+      "links": {},
+      "address": "0x6421678e3AAa611619bBD0311DD3545dc629f68e",
+      "transactionHash": "0x384bcf95c757b57959b5d0d4c5832c95c8ad8122739d18b34443eb311083e7d1"
+    },
+    "1764134292911": {
+      "events": {},
+      "links": {},
+      "address": "0x38882fffB0Fad16935AE06A95662212a28387D22",
+      "transactionHash": "0x0fcaae2c0d844e5e62d5530d106749724f9619c753a17ecb671e28dc02c2ee61"
+    },
+    "1764136189741": {
+      "events": {},
+      "links": {},
+      "address": "0x81a7204aE8e87d3EbA47ef5b0196228aDd2E747a",
+      "transactionHash": "0x8903ed7934e29e65a708477287e9526a620bfdf54430d6b1359e04b0ce379999"
+    },
+    "1764139593026": {
+      "events": {},
+      "links": {},
+      "address": "0x7FeA9E401650c7Bf3f929a27672477208065A854",
+      "transactionHash": "0x3367b8fd897b6b17525629d48e8f8ff8a6ddf1d1b2ddb12186dc17b2b2354893"
+    },
+    "1764141746318": {
+      "events": {},
+      "links": {},
+      "address": "0xB29BB0674AB7D98ADaA037a43b39B14a7FaAF89C",
+      "transactionHash": "0x64fc690d086f6af337c9d48150b8f23f7079aafbbed7b2e7e01c2cfaa5acd380"
+    },
+    "1764145338764": {
+      "events": {},
+      "links": {},
+      "address": "0x7A3fE49fc5d015fb685BD13eA9221CbA7bc02a31",
+      "transactionHash": "0xb8fc7e9b7ddab4711fbf9a1b3f800c339a77d72a023985665e179e4000737093"
+    },
+    "1764146690467": {
+      "events": {},
+      "links": {},
+      "address": "0x066beec1A21019b234341eE70B07c51e3e974aFB",
+      "transactionHash": "0x792e575834571be70169f7d67808d1ee5b8f83c652abac2456b4cbe7c41bcfee"
+    },
+    "1764230049996": {
+      "events": {},
+      "links": {},
+      "address": "0xc411D0494a879C2c8d8729C39932e43FfCFb7FB9",
+      "transactionHash": "0xd0e51edd8bc1ed68bfb75591556296798d2861b370e969680be3139507b61fd8"
+    },
+    "1764231174165": {
+      "events": {},
+      "links": {},
+      "address": "0x24F4F9533F131fd192a8a3B967D3E7434f70B3ba",
+      "transactionHash": "0xe6d61e936fbb61a0a5f601279ced19eb759617d8fbffbf3b39999714a8d821cb"
+    },
+    "1764335242068": {
+      "events": {},
+      "links": {},
+      "address": "0x3BA4C60167D18E5FA2141fB10E980138a64DF237",
+      "transactionHash": "0x78ddc9f52f76aecae37fc4256509e22ed2611b1c4aa0b7acf83ac22ae84c24c4"
+    },
+    "1764377374439": {
+      "events": {},
+      "links": {},
+      "address": "0x7c866e5A6d3642De3B6476167E7d74D5cEf2c863",
+      "transactionHash": "0x27456cf9f626448576e4bc3c8c81f6b62f34a73ec22cdc36332cddc6c05d3477"
+    },
+    "1764388519772": {
+      "events": {},
+      "links": {},
+      "address": "0xE00e44e8f26848CE638282756Ef994dC6AE73546",
+      "transactionHash": "0x65ac54d5d977426faf90eefd8318e4e2e51ac0e5898888e47e38827a2f9f9643"
+    }
+  },
+  "schemaVersion": "3.4.16",
+  "updatedAt": "2025-11-29T03:56:23.342Z",
+  "networkType": "ethereum",
+  "devdoc": {
+    "kind": "dev",
+    "methods": {},
+    "version": 1
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {},
+    "version": 1
+  }
+}
